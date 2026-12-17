@@ -1,0 +1,72 @@
+export const skillCategories = [
+  'Semua',
+  'Development',
+  'Design & Creative',
+  'Organizational & Leadership',
+  'Analytical Skills',
+];
+
+export const skillGroups = [
+  {
+    id: 'development',
+    name: 'Development',
+    description: 'Pengembangan web, aplikasi, dan pengelolaan basis data.',
+    icon: 'code',
+    featured: true,
+    skills: [
+      { name: 'HTML', mark: '5' },
+      { name: 'CSS', mark: '3' },
+      { name: 'JavaScript', mark: 'JS' },
+      { name: 'React.js', mark: 'R' },
+      { name: 'Python', mark: 'Py' },
+      { name: 'PHP', mark: 'PHP' },
+      { name: 'Laravel', mark: 'L' },
+      { name: 'MySQL', mark: 'SQL' },
+      { name: 'MongoDB', mark: 'MDB' },
+    ],
+  },
+  {
+    id: 'design-creative',
+    name: 'Design & Creative',
+    description: 'Desain pengalaman digital dan pembuatan konten.',
+    icon: 'design',
+    skills: [
+      { name: 'UI/UX Design' },
+      { name: 'Figma' },
+      { name: 'Responsive Web Design' },
+      { name: 'Digital Content Creation' },
+      { name: 'Social Media Management' },
+    ],
+  },
+  {
+    id: 'organizational-leadership',
+    name: 'Organizational & Leadership',
+    description: 'Kepemimpinan, koordinasi tim, dan pengelolaan kegiatan.',
+    icon: 'leadership',
+    featured: true,
+    skills: [
+      { name: 'Leadership' },
+      { name: 'Team Management' },
+      { name: 'Organizational Management' },
+      { name: 'Event Planning & Management' },
+      { name: 'Public Relations (Humas)' },
+      { name: 'Public Speaking' },
+      { name: 'Team Coordination' },
+      { name: 'Administration & Documentation' },
+    ],
+  },
+  {
+    id: 'analytical-skills',
+    name: 'Analytical Skills',
+    description: 'Analisis proses, sistem, data, dan pemecahan masalah.',
+    icon: 'analysis',
+    skills: [
+      { name: 'Business Process Analysis' },
+      { name: 'System Analysis' },
+      { name: 'IT Governance (COBIT 2019)' },
+      { name: 'Data Analysis' },
+      { name: 'Database Management' },
+      { name: 'Algorithm & Problem Solving' },
+    ],
+  },
+];

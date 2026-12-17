@@ -1,0 +1,290 @@
+:root {
+  color-scheme: light;
+
+  /* Palet Utama & Permukaan (Clearday) */
+  --primary: #315b4b;
+  --primary-hover: #24483a;
+  --primary-pressed: #1b392e;
+  --on-primary: #ffffff;
+
+  --surface: #f8f8f5;
+  --surface-card: #ffffff;
+  --surface-tray: #ecece6;
+  --tint: #dde8df;
+
+  --on-surface: #0b1220;
+  --on-surface-variant: #5a6475;
+
+  /* Sky Panel & Kontras Gelap */
+  --sky-top: #28483d;
+  --sky: #315b4b;
+  --sky-low: #3f6858;
+  --on-sky: #ffffff;
+  --on-sky-variant: rgba(255, 255, 255, 0.94);
+
+  /* Token RGB untuk efek ombak pada canvas kursor */
+  --wave-primary-rgb: 18, 87, 227;
+  --wave-accent-rgb: 14, 165, 233;
+  --wave-foam-rgb: 56, 189, 248;
+  --wave-sky-primary-rgb: 255, 255, 255;
+  --wave-sky-accent-rgb: 186, 230, 253;
+  --wave-sky-foam-rgb: 224, 242, 254;
+
+  --inverse-surface: #0b1220;
+  --inverse-surface-hover: #1b2740;
+  --inverse-on-surface: #ffffff;
+
+  /* Garis, Kaca, & Bayangan */
+  --glass-rim: rgba(255, 255, 255, 0.28);
+  --halo: rgba(255, 255, 255, 0.14);
+  --scrim: rgba(11, 18, 32, 0.48);
+  --hairline: rgba(11, 18, 32, 0.08);
+  --hairline-strong: rgba(11, 18, 32, 0.16);
+  --hairline-on-sky: rgba(255, 255, 255, 0.32);
+  --shadow: rgba(18, 52, 120, 0.14);
+  --glass-edge: rgba(18, 52, 120, 0.1);
+  --glow: rgba(18, 87, 227, 0.32);
+
+  /* Permukaan & Aksen Kontekstual */
+  --grid-line: rgba(11, 18, 32, 0.035);
+  --card-wash-color: rgba(220, 235, 253, 0.5);
+  --nav-glass: rgba(255, 255, 255, 0.78);
+  --core-badge-bg: linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+  --wave-foam-fill: rgba(220, 235, 253, 0.42);
+  --hero-btn-sec-bg: #ffffff;
+  --hero-btn-sec-hover: #eef2f8;
+  --hero-btn-sec-color: #0b1220;
+  --hero-btn-sec-border: transparent;
+  --chip-active-border: rgba(18, 87, 227, 0.16);
+  --channel-bg: rgba(11, 18, 32, 0.16);
+  --channel-bg-hover: rgba(11, 18, 32, 0.26);
+  --channel-border: rgba(255, 255, 255, 0.22);
+  --channel-border-hover: rgba(255, 255, 255, 0.4);
+
+  /* Status */
+  --success: #176b39;
+  --success-container: #dff5e4;
+
+  /* Footer (mengikuti gradasi langit Hero di Light Mode) */
+  --footer-backdrop: var(--sky-top);
+  --footer-bg-top: var(--sky-top);
+  --footer-bg-mid: var(--sky);
+  --footer-bg-low: var(--sky-low);
+  --footer-glow: var(--halo);
+  --footer-grid: rgba(255, 255, 255, 0.08);
+  --footer-ink: var(--on-sky);
+  --footer-wordmark: #ffffff;
+  --footer-link: rgba(255, 255, 255, 0.92);
+  --footer-link-hover: #ffffff;
+  --footer-muted: rgba(255, 255, 255, 0.78);
+  --footer-muted-soft: rgba(255, 255, 255, 0.72);
+  --footer-muted-strong: rgba(255, 255, 255, 0.9);
+  --footer-line: rgba(255, 255, 255, 0.22);
+  --footer-control: rgba(11, 18, 32, 0.16);
+  --footer-control-hover: rgba(11, 18, 32, 0.28);
+  --footer-control-border: rgba(255, 255, 255, 0.28);
+  --footer-control-border-hover: rgba(255, 255, 255, 0.48);
+  --footer-focus: #ffffff;
+  --footer-veil: rgba(11, 24, 62, 0.34);
+
+  /* Tipografi */
+  --font-display: 'Figtree', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radius Konsentris (Tray = Card + 8px rim) */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  /* Gerak */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --primary: #60a5fa;
+  --primary-hover: #7db8ff;
+  --primary-pressed: #3b82f6;
+  --on-primary: #071326;
+
+  --surface: #0b1120;
+  --surface-card: #111a2e;
+  --surface-tray: #16223a;
+  --tint: rgba(96, 165, 250, 0.16);
+
+  --on-surface: #eef2f8;
+  --on-surface-variant: #9aa7bd;
+
+  --sky-top: #0c1f4a;
+  --sky: #102a63;
+  --sky-low: #133275;
+  --on-sky: #f4f7fb;
+  --on-sky-variant: rgba(226, 236, 252, 0.86);
+
+  --wave-primary-rgb: 96, 165, 250;
+  --wave-accent-rgb: 56, 189, 248;
+  --wave-foam-rgb: 186, 230, 253;
+  --wave-sky-primary-rgb: 191, 219, 254;
+  --wave-sky-accent-rgb: 125, 211, 252;
+  --wave-sky-foam-rgb: 224, 242, 254;
+
+  --inverse-surface: #eef2f8;
+  --inverse-surface-hover: #ffffff;
+  --inverse-on-surface: #0b1220;
+
+  --glass-rim: rgba(226, 236, 255, 0.16);
+  --halo: rgba(96, 165, 250, 0.18);
+  --scrim: rgba(2, 6, 18, 0.72);
+  --hairline: rgba(226, 236, 255, 0.09);
+  --hairline-strong: rgba(226, 236, 255, 0.18);
+  --hairline-on-sky: rgba(226, 236, 255, 0.22);
+  --shadow: rgba(2, 6, 18, 0.52);
+  --glass-edge: rgba(226, 236, 255, 0.12);
+  --glow: rgba(96, 165, 250, 0.28);
+
+  --grid-line: rgba(226, 236, 255, 0.045);
+  --card-wash-color: rgba(59, 130, 246, 0.12);
+  --nav-glass: rgba(15, 23, 42, 0.8);
+  --core-badge-bg: linear-gradient(180deg, #16233d 0%, #111b31 100%);
+  --wave-foam-fill: rgba(96, 165, 250, 0.28);
+  --hero-btn-sec-bg: rgba(255, 255, 255, 0.1);
+  --hero-btn-sec-hover: rgba(255, 255, 255, 0.18);
+  --hero-btn-sec-color: #f4f7fb;
+  --hero-btn-sec-border: rgba(226, 236, 255, 0.24);
+  --chip-active-border: rgba(96, 165, 250, 0.32);
+  --channel-bg: rgba(7, 13, 30, 0.34);
+  --channel-bg-hover: rgba(7, 13, 30, 0.52);
+  --channel-border: rgba(226, 236, 255, 0.18);
+  --channel-border-hover: rgba(226, 236, 255, 0.38);
+
+  --success: #4ade80;
+  --success-container: rgba(34, 197, 94, 0.16);
+
+  --footer-backdrop: #040812;
+  --footer-bg-top: #040812;
+  --footer-bg-mid: #060d1f;
+  --footer-bg-low: #081229;
+  --footer-glow: rgba(96, 165, 250, 0.14);
+  --footer-grid: rgba(226, 236, 255, 0.045);
+  --footer-ink: #eef2f8;
+  --footer-wordmark: #f8fafc;
+  --footer-link: rgba(238, 242, 248, 0.86);
+  --footer-link-hover: #ffffff;
+  --footer-muted: rgba(226, 236, 255, 0.62);
+  --footer-muted-soft: rgba(226, 236, 255, 0.54);
+  --footer-muted-strong: rgba(226, 236, 255, 0.8);
+  --footer-line: rgba(226, 236, 255, 0.12);
+  --footer-control: rgba(255, 255, 255, 0.06);
+  --footer-control-hover: rgba(255, 255, 255, 0.14);
+  --footer-control-border: rgba(226, 236, 255, 0.18);
+  --footer-control-border-hover: rgba(226, 236, 255, 0.34);
+  --footer-focus: #60a5fa;
+  --footer-veil: rgba(2, 6, 18, 0.48);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+  scrollbar-gutter: stable;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--surface);
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 160px 160px;
+  background-position: top center;
+  color: var(--on-surface);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+ul,
+dl,
+dd,
+p,
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
